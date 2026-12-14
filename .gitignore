@@ -1,17 +1,49 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
-.env
-*.log
+*.py[cod]
+*$py.class
+*.so
 
-# Personal data
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+tempCodeRunnerFile.py
+
+# ULTRON personal data
 face_data.json
 conversation_history.json
 ultron_memory.json
 
-# Model weights
-yolov8n.pt
-
-# Audio recordings
+# Personal recordings
 *.wav
 *.mp3
+
+# AI model weights
+yolov8n.pt
+
+# Testing and cache
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
