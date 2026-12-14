@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+
+# Personal data
+face_data.json
+conversation_history.json
+ultron_memory.json
+
+# Model weights
+yolov8n.pt
+
+# Audio recordings
+*.wav
+*.mp3
